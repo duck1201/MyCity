@@ -94,6 +94,8 @@ Entre com a conta de cidadão fornecida pelo responsável pela instalação. Aut
 
 ### Referências do projeto
 
+O [relatório final do trabalho prático](docs/relatorio-final.pdf) reúne as etapas do projeto e os resultados da demonstração.
+
 A pasta [`docs/references/`](docs/references/) reúne o material acadêmico original do MyCity, incluindo [escopo](docs/references/escopo-do-projeto.md), [requisitos](docs/references/requisitos.md), [personas e mapa de empatia](docs/references/personas-mapa-de-empatia.md), [diagrama](docs/references/diagrama-de-casos-de-uso.md), [casos de uso estendidos](docs/references/casos-de-uso-estendidos.md) e [wireframes](docs/references/wireframes/).
 
 ## Contribuir

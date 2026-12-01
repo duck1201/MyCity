@@ -24,3 +24,8 @@ apps/api/src/generated/
 /.claude/skills/prod-vm/
 /.agents/skills/prod-vm-local/
 /.claude/skills/prod-vm-local/
+
+# Local academic materials
+/relatorios/
+/*.pdf
+/*.pptx
